@@ -1,0 +1,7 @@
+row_num,position_code,station_code,station_name,indicator_code,Wskaźnik,Czas uśredniania,Typ pomiaru,Data uruchomienia,Data zamknięcia,Województwo,Nazwa strefy
+1143,KpRypinNowaSMOBTMP-oksylen-1g,KpRypinNowaSMOBTMP,Rypin,oksylen,o-ksylen,1-godzinny,automatyczny,2025-01-01 00:00:00,,KUJAWSKO-POMORSKIE,strefa kujawsko-pomorska
+2758,MpZlockieMusMOB-PM10-1g,MpZlockieMusMOB,"Złockie, szkoła podstawowa",PM10,pył zawieszony PM10,1-godzinny,automatyczny,2025-01-01 00:00:00,,MAŁOPOLSKIE,strefa małopolska
+3946,PkRzeszWIOSLang-C6H6-24g,PkRzeszWIOSLang,Rzeszów-Langiewicza WIOS,C6H6,benzen,24-godzinny,manualny,2002-01-01 00:00:00,2003-12-31 00:00:00,PODKARPACKIE,miasto Rzeszów
+3947,PkRzeszWIOSLang-NO2-24g,PkRzeszWIOSLang,Rzeszów-Langiewicza WIOS,NO2,dwutlenek azotu,24-godzinny,manualny,1993-01-01 00:00:00,2004-12-31 00:00:00,PODKARPACKIE,miasto Rzeszów
+3948,PkRzeszWIOSLang-SO2-24g,PkRzeszWIOSLang,Rzeszów-Langiewicza WIOS,SO2,dwutlenek siarki,24-godzinny,manualny,1993-01-01 00:00:00,2004-12-31 00:00:00,PODKARPACKIE,miasto Rzeszów
+4170,PmGdaGrunwalTMP-NOx-1g,PmGdaGrunwalTMP,"Gdańsk, Al. Grunwaldzka",NOx,tlenki azotu,1-godzinny,automatyczny,2024-01-01 00:00:00,,POMORSKIE,aglomeracja trójmiejska
