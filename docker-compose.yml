@@ -1,0 +1,37 @@
+services:
+  db:
+    image: postgres:17
+    container_name: air_quality_pg
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: air_quality
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: change_me_local
+    ports:
+      - "5433:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d air_quality"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  etl:
+    image: air-quality-etl
+    container_name: air_quality_etl
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_NAME: air_quality
+      DB_USER: postgres
+      DB_PASSWORD: change_me_local
+    volumes:
+      - .:/app
+    command: ["python", "-c", "import numpy, pandas, openpyxl, psycopg; print('ETL container ready')"]
+
+volumes:
+  pg_data:
